@@ -1,0 +1,18 @@
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\bin\Debug\Mortal Kombat.exe.config
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\bin\Debug\Mortal Kombat.exe
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\bin\Debug\Mortal Kombat.pdb
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Mortal Kombat.csproj.AssemblyReference.cache
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Mortal_Kombat.Form1.resources
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Mortal_Kombat.Properties.Resources.resources
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Mortal Kombat.csproj.GenerateResource.cache
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Mortal Kombat.csproj.CoreCompileInputs.cache
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Mortal Kombat.exe
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Mortal Kombat.pdb
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Mortal_Kombat.GameForm.resources
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\bin\Debug\mk3-01000.mp3
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\bin\Debug\Interop.WMPLib.dll
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Interop.WMPLib.dll
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\obj\Debug\Mortal Kombat.csproj.ResolveComReference.cache
+C:\Users\Sinedd\source\repos\Project 1\Game Project\Mortal Kombat\bin\Debug\round1.mp3
